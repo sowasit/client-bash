@@ -9,13 +9,13 @@
 #   source /path/to/sowasit.sh
 #
 # Configuration (via environment variables):
-#   SOWASIT_BASE_URL  - API base URL (default: https://api.sowasit.io)
+#   SOWASIT_BASE_URL  - API base URL (default: https://api.sowasit.io/v1)
 #   SOWASIT_API_KEY   - API key for authentication
 #
 # Dependencies: curl, jq
 ################################################################################
 
-SOWASIT_BASE_URL="${SOWASIT_BASE_URL:-https://api.sowasit.io}"
+SOWASIT_BASE_URL="${SOWASIT_BASE_URL:-https://api.sowasit.io/v1}"
 SOWASIT_API_KEY="${SOWASIT_API_KEY:-}"
 _SOWASIT_TOKEN=""
 

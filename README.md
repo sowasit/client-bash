@@ -27,7 +27,7 @@ Source the library in your script:
 source /path/to/sowasit.sh
 
 # Configuration via environment variables
-export SOWASIT_BASE_URL="https://api.sowasit.io"
+export SOWASIT_BASE_URL="https://api.sowasit.io/v1"
 export SOWASIT_API_KEY="live_xxxxx"
 ```
 
